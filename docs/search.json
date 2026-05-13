@@ -1,0 +1,65 @@
+[
+  {
+    "objectID": "creative-work.html",
+    "href": "creative-work.html",
+    "title": "Creative Work",
+    "section": "",
+    "text": "My creative work focuses on sports videography, photography, event coverage, and social media content.\n\n\n\n\n\n\nI create visual content for sports, events, and promotional projects. My goal is to capture moments that feel clean, energetic, and professional.\nSports Photography Videography Editing Social Media Brand Content"
+  },
+  {
+    "objectID": "creative-work.html#photography-videography",
+    "href": "creative-work.html#photography-videography",
+    "title": "Creative Work",
+    "section": "",
+    "text": "I create visual content for sports, events, and promotional projects. My goal is to capture moments that feel clean, energetic, and professional.\nSports Photography Videography Editing Social Media Brand Content"
+  },
+  {
+    "objectID": "creative-work.html#services",
+    "href": "creative-work.html#services",
+    "title": "Creative Work",
+    "section": "Services",
+    "text": "Services\n\n\nSports Highlights\nGame footage, highlight reels, and athlete-focused content.\n\n\nEvent Coverage\nPhoto and video coverage for events, showcases, and school projects.\n\n\nSocial Media Content\nShort-form videos and clean edits for Instagram, TikTok, and brand pages."
+  },
+  {
+    "objectID": "dashboard.html",
+    "href": "dashboard.html",
+    "title": "Dashboard",
+    "section": "",
+    "text": "This page is for marketing dashboards and performance reports.\n\n\n\nTrack users, views, engagement, traffic sources, and audience behavior.\n\n\n\nTrack reach, impressions, engagement, followers, and content performance.\n\n\n\nTrack campaign goals, conversions, clicks, and marketing performance.\n\n\n\n\nThis section can include screenshots or links from Google Analytics, Looker Studio, Tableau, or Excel dashboards."
+  },
+  {
+    "objectID": "dashboard.html#future-dashboard-additions",
+    "href": "dashboard.html#future-dashboard-additions",
+    "title": "Dashboard",
+    "section": "",
+    "text": "This section can include screenshots or links from Google Analytics, Looker Studio, Tableau, or Excel dashboards."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Home",
+    "section": "",
+    "text": "Marketing student, sports videographer, photographer, and creative storyteller.\nI build content that connects visuals, branding, and data. My portfolio highlights marketing analytics projects, dashboard work, revealjs presentations, and creative photography/video work.\nView My Projects Contact Me"
+  },
+  {
+    "objectID": "index.html#portfolio-focus",
+    "href": "index.html#portfolio-focus",
+    "title": "Home",
+    "section": "Portfolio Focus",
+    "text": "Portfolio Focus\n\n\nMarketing Analytics\nR projects, data wrangling, dashboards, and research-based analysis.\n\n\nSports Media\nVideography, photography, highlights, and social media content.\n\n\nDigital Marketing\nBranding, content strategy, campaign ideas, and audience engagement."
+  },
+  {
+    "objectID": "index.html#featured-photography",
+    "href": "index.html#featured-photography",
+    "title": "Home",
+    "section": "Featured Photography",
+    "text": "Featured Photography\n\nThis image represents part of my photography and sports media work."
+  },
+  {
+    "objectID": "marketing-analytics.html",
+    "href": "marketing-analytics.html",
+    "title": "Marketing Analytics",
+    "section": "",
+    "text": "Marketing Analytics Projects\nThese are projects I completed for marketing analytics, data wrangling, and R/Quarto work.\n\n\nRPE Project\nExploratory data analysis and data preparation for a research question using R and Quarto.\nOpen Project\n\n\nData Wrangling with Tidyverse\nData cleaning, organizing, and transforming with tidyverse tools in R.\nOpen Project\n\n\nM05-2 Application Assignment\nApplication assignment focused on preparing and wrangling data for analysis.\nOpen Project\n\n\nGroup 1 Project\nGroup project showing collaboration, organization, and marketing analytics work.\nOpen Project"
+  }
+]
